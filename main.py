@@ -207,7 +207,7 @@ def set_names(font: TTFont, info: dict) -> None:
         name.setName(full, 4, pid, eid, lid)
         name.setName(ps, 6, pid, eid, lid)
         name.setName(
-            "Copyright 2026 Akira (https://github.com/satoi8080/CanTone). "
+            "Copyright 2026 Akira (https://github.com/arsk-dev/CanTone). "
             "Portions Copyright 2022 The Noto Project Authors "
             "(https://github.com/notofonts/latin-greek-cyrillic).",
             0,
@@ -225,7 +225,7 @@ def set_names(font: TTFont, info: dict) -> None:
             eid,
             lid,
         )
-        name.setName("https://github.com/satoi8080/CanTone", 11, pid, eid, lid)
+        name.setName("https://github.com/arsk-dev/CanTone", 11, pid, eid, lid)
         name.setName(
             "This Font Software is licensed under the SIL Open Font License, "
             "Version 1.1. This license is available with a FAQ at "

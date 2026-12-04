@@ -54,7 +54,7 @@ CanTone は 2 つのフォントを用意しており、違いは**陰平（第 
 
 ## ダウンロード
 
-[Releases](https://github.com/satoi8080/CanTone/releases) から最新の `CanToneSans-*.zip` を取得してください。
+[Releases](https://github.com/arsk-dev/CanTone/releases) から最新の `CanToneSans-*.zip` を取得してください。
 展開すると `CanToneSansHK-Regular.ttf`、`CanToneSansGZ-Regular.ttf` と
 フォントのライセンス `OFL.txt` が入っています。
 
@@ -74,7 +74,7 @@ CanTone は 2 つのフォントを用意しており、違いは**陰平（第 
   からビルドしており、OFL の条件により派生フォントも OFL で配布する必要があります。
 - **ソースコードとビルドツール**：[MIT](LICENSE)。
 
-同じ作者による姉妹プロジェクト [KanaKira](https://github.com/satoi8080/KanaKira) と
+同じ作者による姉妹プロジェクト [KanaKira](https://github.com/arsk-dev/KanaKira) と
 同じ発想です。
 
 ---

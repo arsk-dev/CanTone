@@ -52,7 +52,7 @@ CanTone 提供两个字型，差别**只在阴平（第 1 声）**：
 
 ## 下载
 
-到 [Releases](https://github.com/satoi8080/CanTone/releases) 下载最新的 `CanToneSans-*.zip`，解压后即得
+到 [Releases](https://github.com/arsk-dev/CanTone/releases) 下载最新的 `CanToneSans-*.zip`，解压后即得
 `CanToneSansHK-Regular.ttf`、`CanToneSansGZ-Regular.ttf` 与字型授权 `OFL.txt`。
 
 ## 使用方式
@@ -71,7 +71,7 @@ CanTone 提供两个字型，差别**只在阴平（第 1 声）**：
   依 OFL 条款，衍生字型须同样以 OFL 发布。
 - **源码与构建工具**：[MIT](LICENSE)。
 
-与同作者的 [KanaKira](https://github.com/satoi8080/KanaKira) 为姊妹项目，理念一脉相承。
+与同作者的 [KanaKira](https://github.com/arsk-dev/KanaKira) 为姊妹项目，理念一脉相承。
 
 ---
 

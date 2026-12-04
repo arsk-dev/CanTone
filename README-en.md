@@ -57,7 +57,7 @@ largely merged it into the high-level 55. The other six tones are identical in b
 
 ## Download
 
-Grab the latest `CanToneSans-*.zip` from the [Releases page](https://github.com/satoi8080/CanTone/releases).
+Grab the latest `CanToneSans-*.zip` from the [Releases page](https://github.com/arsk-dev/CanTone/releases).
 Unzip it for `CanToneSansHK-Regular.ttf`, `CanToneSansGZ-Regular.ttf` and `OFL.txt`,
 the fonts' license.
 
@@ -78,7 +78,7 @@ This repository is licensed in two parts:
   also under OFL 1.1; the OFL requires derivative fonts to stay under the OFL.
 - **Source code and build tooling**: [MIT](LICENSE).
 
-A sibling project to [KanaKira](https://github.com/satoi8080/KanaKira) by the same
+A sibling project to [KanaKira](https://github.com/arsk-dev/KanaKira) by the same
 author, sharing the same concept.
 
 ---
