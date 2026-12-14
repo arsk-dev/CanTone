@@ -86,8 +86,24 @@ def build_chart():
     )
 
     rows = [
-        ("CanTone Sans GZ", "廣州 Guangzhou", gz, chao_gz, r1_label_y, r1_panel_y, r1_chao_y),
-        ("CanTone Sans HK", "香港 Hong Kong", hk, chao_hk, r2_label_y, r2_panel_y, r2_chao_y),
+        (
+            "CanTone Sans GZ",
+            "廣州 Guangzhou",
+            gz,
+            chao_gz,
+            r1_label_y,
+            r1_panel_y,
+            r1_chao_y,
+        ),
+        (
+            "CanTone Sans HK",
+            "香港 Hong Kong",
+            hk,
+            chao_hk,
+            r2_label_y,
+            r2_panel_y,
+            r2_chao_y,
+        ),
     ]
     for title, sub, ft, chao, label_y, panel_y, chao_y in rows:
         svg.append(
